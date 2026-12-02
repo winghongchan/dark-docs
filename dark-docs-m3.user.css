@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           Dark Docs
 @namespace      userstyles.world/user/winghongchan
-@version        2026.11.07
+@version        2026.12.01
 @description    A googley dark mode for Google Docs
 @author         Walter winghongchan
 @homepageURL    https://github.com/winghongchan/dark-docs
@@ -101,6 +101,7 @@ Google Docs renders each page as a single <canvas> element, which may have made 
     --ddocs-inverse-on-surface-hover: #d5d6d6;
     --ddocs-inverse-on-surface-focus: #cfcfd0;
     --ddocs-inverse-on-surface-pressed: #cfcfd0;
+    --ddocs-inverse-primary: #0b57d0;
     --ddocs-surface-tint: #6750A4; // Definitely not this.
     
     // State layers (a translucent overlay is placed over things that are hovered, focused, &c.)
@@ -1067,6 +1068,7 @@ Google Docs renders each page as a single <canvas> element, which may have made 
     --gm3-sys-color-surface-container-high: var(--ddocs-surface-container-high);
     --gm3-sys-color-surface-bright: var(--ddocs-surface-bright);
     --gm3-sys-color-surface-dim: var(--ddocs-surface-dim);
+    --gm3-sys-color-inverse-primary: var(--ddocs-inverse-primary);
     --gm3-sys-color-outline-variant: var(--ddocs-outline-variant);
     
     --gm3-select-shared-menu-container-color: var(--ddocs-surface-container-low);
@@ -6476,7 +6478,9 @@ Google Docs renders each page as a single <canvas> element, which may have made 
     --gm3-button-filled-disabled-label-text-color: color-mix(in srgb, var(--ddocs-on-surface), transparent 62%);
     
     --dt-background: var(--ddocs-background);
+    --gm3-sys-color-background: var(--ddocs-background);
     --dt-on-background: var(--ddocs-on-background);
+    --gm3-sys-color-on-background: var(--ddocs-on-background);
     --dt-surface: var(--ddocs-surface);
     --dt-on-surface: var(--ddocs-on-surface);
     --dt-surface-container-high: var(--ddocs-surface-container-high);
@@ -6487,6 +6491,7 @@ Google Docs renders each page as a single <canvas> element, which may have made 
     --gm3-sys-color-surface-container-lowest: var(--ddocs-surface-container-lowest);
     
     --dt-surface1: var(--ddocs-surface-container-low);
+    --gm3-sys-color-surface: var(--ddocs-surface);
     --mdc-theme-surface: var(--ddocs-surface);
     --dt-surface3: var(--ddocs-surface-container-high);
     --dt-neutral-container: var(--ddocs-surface-container-highest);
@@ -6503,6 +6508,9 @@ Google Docs renders each page as a single <canvas> element, which may have made 
     
     --dt-outline: var(--ddocs-outline);
     --dt-outline-variant: var(--ddocs-outline-variant);
+    --gm3-sys-color-outline-variant: var(--ddocs-outline-variant);
+    
+    --ws-sys-color-extended-on-grey-outline: var(--ddocs-on-surface-variant);
   }
 
   .eVDL2-WsjYwc /* Background */ {
@@ -6976,12 +6984,13 @@ Google Docs renders each page as a single <canvas> element, which may have made 
       border-radius: var(--ddocs-corner-s);
     }
   }
-  #contents {
+  #contents .doc-content {
+    filter: var(--darkfilter);
     a:link {
       color: inherit;
     }
-    .doc-content {
-      filter: @document-filter;
+    img {
+      filter: invert();
     }
   }
 }

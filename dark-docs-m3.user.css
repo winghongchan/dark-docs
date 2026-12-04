@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           Dark Docs
 @namespace      userstyles.world/user/winghongchan
-@version        2026.12.01
+@version        2026.12.03
 @description    A googley dark mode for Google Docs
 @author         Walter winghongchan
 @homepageURL    https://github.com/winghongchan/dark-docs
@@ -28,7 +28,7 @@ Read a copy of this license at https://www.gnu.org/licenses/gpl-3.0.html
 /* Notice for Chrome (or Vivaldi, Edge, &c.) users
 Google Docs renders each page as a single <canvas> element, which may have made it impossible to un-invert images while using the Invert document filter in Dark Docs. If you need to view images un-inverted, you can switch to the Dim filter or turn off document filters: open the Stylus extension, click on the cog beside “Dark Docs”, and change the Document filter to “Dim”, “Sepia”, or “None”.
 */
-@-moz-document url-prefix("https://docs.google.com/document/d/"), url-prefix("https://docs.google.com/document/u/"), regexp("https:\\/\\/docs\\.google\\.com\\/sharing\\/boq\\/driveshare\\?[\\s\\S]+origin=https%3A%2F%2Fdocs\\.google\\.com"), regexp("https:\\/\\/(docs|drive)\\.google\\.com\\/drivesharing\\/driveshare\\?[\\S]+origin=https%3A%2F%2Fdocs\\.google\\.com[\\S]+"), regexp("https:\\/\\/docs\\.google\\.com\\/picker\\/v2\\/home\\?[\\s\\S]+&parent=https%3A%2F%2Fdocs\\.google\\.com[\\s\\S]+"), regexp("https:\\/\\/docs\\.google\\.com\\/picker\\/v2\\/home\\?req=.*%22Google%20Drive%22.*%22Replace%22.*%22replace-image%22.*&parent=https%3A%2F%2Fdocs\\.google\\.com&pfname=&rpctoken=[0-9]+"), regexp("(https:\\/\\/meet.google.com\\/_\\/frame\\?authUser=\\d+&frameType=2&origin=https%3A%2F%2Fdocs.google.com#cb=pip_frame)"), regexp("https:\\/\\/docs\\.google\\.com\\/picker\\/v2\\/home\\?req=.*%22explore-drive.*&parent=https%3A%2F%2Fdocs\\.google\\.com&pfname=&rpctoken=[0-9]+"), regexp("https:\\/\\/docs\\.google\\.com\\/picker\\/v2\\/home\\?req=.*%22Google%20Photos%22.*&parent=https%3A%2F%2Fdocs\\.google\\.com&pfname=&rpctoken=[0-9]+"), url-prefix("https://docs.google.com/viewer?a=v&pid=kix-pp&srcid=id%3D1lsgKVqNTqLPVvc5ZTz22EXHH4dOpGnHnZMykE-5ZKk0%2Cprint%3D1%2Cmp%3Df&chrome=false&pp=true&authuser=0"), regexp("https:\\/\\/docs\\.google\\.com\\/viewer\\?a=v&pid=(kix-pp|pch)&srcid=.*&chrome=false&pp=true&authuser=[0-9]+"), regexp("https:\\/\\/meet\\.google\\.com\\/_\\/frame\\?authuser=[0-9]+&frameType=2&origin=https%3A%2F%2Fdocs.google.com#cb=pip_frame"), regexp("https:\\/\\/meet\\.google\\.com\\/_\\/frame\\?authuser=[0-9]+&frameType=6&origin=https%3A%2F%2Fdocs\\.google\\.com#cb=pip_frame"), regexp("https:\\/\\/drive\\.google\\.com\\/picker\\/minpick\\/main\\?parent=https%3A%2F%2Fdocs\\.google\\.com&mreq=[\\S]+%22application%2Fvnd\\.google-apps\\.document%22[\\S]+"), regexp("https:\\/\\/drive\\.google\\.com\\/picker\\/minpick\\/main\\?parent=https%3A%2F%2Fdocs\\.google\\.com&mreq=%5B%22mireq%22%2C%5B\\d+%2C\\d+%2C%22kix-(copy|move)%22%2C%5B%22https%3A%2F%2Fdocs\\.google\\.com[\\s\\S]+&parent=https%3A%2F%2Fdocs\\.google\\.com&pfname=&rpctoken=\\d+"), regexp("https:\\/\\/contacts\\.google\\.com\\/widget\\/hovercard\\/v\\/2\\?origin=https%3A%2F%2Fdocs\\.google\\.com[\\S]+parent=https%3A%2F%2Fdocs\\.google\\.com[\\S]+"), regexp("https:\\/\\/(docs|drive)\\.google\\.com\\/drivesharing\\/requestaccess\\?[\\S]+&initialCommandHint=current_user_request_access&origin=https%3A%2F%2Fdocs\\.google\\.com[\\S]+"), url-prefix("https://docs.google.com/picker/v2/home?req=%5B%22ireq%22%2C%5Bnull%2C%5B%5B1%2C6%5D%2C%5B%5D%2C%5B%5D%2C%5B%5D%2C%5B2048%2C2048%5D%5D%2C%5B1%5D%2Cnull%2Cnull%2C%5B") /* Copy file dialog folder picker */ {
+@-moz-document url-prefix("https://docs.google.com/document/d/"), url-prefix("https://docs.google.com/document/u/"), regexp("https:\\/\\/docs\\.google\\.com\\/picker\\/v2\\/home\\?[\\s\\S]+Google%20Images[\\s\\S]+parent=https%3A%2F%2Fdocs\\.google\\.com[\\s\\S]+"), regexp("https:\\/\\/docs\\.google\\.com\\/sharing\\/boq\\/driveshare\\?[\\s\\S]+origin=https%3A%2F%2Fdocs\\.google\\.com"), regexp("https:\\/\\/(docs|drive)\\.google\\.com\\/drivesharing\\/driveshare\\?[\\S]+origin=https%3A%2F%2Fdocs\\.google\\.com[\\S]+"), regexp("https:\\/\\/docs\\.google\\.com\\/drivesharing\\/dialog\\/share\\?[\\s\\S]+&origin=https%3A%2F%2Fdocs\\.google\\.com[\\s\\S]+"), regexp("(https:\\/\\/meet.google.com\\/_\\/frame\\?authUser=\\d+&frameType=2&origin=https%3A%2F%2Fdocs.google.com#cb=pip_frame)"), url-prefix("https://docs.google.com/viewer?a=v&pid=kix-pp&srcid=id%3D1lsgKVqNTqLPVvc5ZTz22EXHH4dOpGnHnZMykE-5ZKk0%2Cprint%3D1%2Cmp%3Df&chrome=false&pp=true&authuser=0"), regexp("https:\\/\\/docs\\.google\\.com\\/viewer\\?a=v&pid=(kix-pp|pch)&srcid=.*&chrome=false&pp=true&authuser=[0-9]+"), regexp("https:\\/\\/meet\\.google\\.com\\/_\\/frame\\?authuser=[0-9]+&frameType=2&origin=https%3A%2F%2Fdocs.google.com#cb=pip_frame"), regexp("https:\\/\\/meet\\.google\\.com\\/_\\/frame\\?authuser=[0-9]+&frameType=6&origin=https%3A%2F%2Fdocs\\.google\\.com#cb=pip_frame"), regexp("https:\\/\\/drive\\.google\\.com\\/picker\\/minpick\\/main\\?parent=https%3A%2F%2Fdocs\\.google\\.com&mreq=[\\S]+%22application%2Fvnd\\.google-apps\\.document%22[\\S]+"), regexp("https:\\/\\/contacts\\.google\\.com\\/widget\\/hovercard\\/v\\/2\\?origin=https%3A%2F%2Fdocs\\.google\\.com[\\S]+parent=https%3A%2F%2Fdocs\\.google\\.com[\\S]+"), regexp("https:\\/\\/(docs|drive)\\.google\\.com\\/drivesharing\\/requestaccess\\?[\\S]+&initialCommandHint=current_user_request_access&origin=https%3A%2F%2Fdocs\\.google\\.com[\\S]+") /* Copy file dialog folder picker */ {
   // Variables
   :root {
     
@@ -5589,6 +5589,14 @@ Google Docs renders each page as a single <canvas> element, which may have made 
 @-moz-document url-prefix("https://docs.google.com/document/d/") {
 /* Right sidebars */
   
+  .DocsSidebarComponentsScrollableContentContainer {
+    margin: 0;
+    padding: 0; // This is due to Dark Docs not using persistent scrollbars
+    &:has(>.DocsSidebarComponentsSidebarIframe) {
+      scrollbar-width: none;
+    }
+  }
+  
   // Apps (the bar with calendar, notes, maps, &c.)
   .docs-companion-app-switcher-container {
     .app-switcher-button {
@@ -5709,752 +5717,85 @@ Google Docs renders each page as a single <canvas> element, which may have made 
   }
 }
 
-@-moz-document url-prefix("https://docs.google.com/picker/v2/home?req=%5B%22ireq%22%2C%5Bnull%2C%5B%5B1%2C6%5D%2C%5B%5D%2C%5B%5D%2C%5B%5D%2C%5B2048%2C2048%5D%5D%2C%5B1%5D%2Cnull%2Cnull%2C%5B"), regexp("https:\\/\\/docs\\.google\\.com\\/picker\\/v2\\/home\\?req=.*%22Google%20Drive%22.*%22Replace%22.*%22replace-image%22.*&parent=https%3A%2F%2Fdocs\\.google\\.com&pfname=&rpctoken=[0-9]+"), regexp("https:\\/\\/docs\\.google\\.com\\/picker\\/v2\\/home\\?req=.*%22explore-drive.*&parent=https%3A%2F%2Fdocs\\.google\\.com&pfname=&rpctoken=[0-9]+"), regexp("https:\\/\\/drive\\.google\\.com\\/picker\\/minpick\\/main\\?parent=https%3A%2F%2Fdocs\\.google\\.com&mreq=%5B%22mireq%22%2C%5B\\d+%2C\\d+%2C%22kix-(copy|move)%22%2C%5B%22https%3A%2F%2Fdocs\\.google\\.com[\\s\\S]+&parent=https%3A%2F%2Fdocs\\.google\\.com&pfname=&rpctoken=\\d+")  { 
-/* Google Drive file picker */
-  /* The last url is for the Copy file / Move / Shortcut dialog folder picker */
-  
-  // Insert, replace, explore
-  :root, .XV0XSd.KkxPLb, .vhoiae.KkxPLb {
-    --dt-background: var(--ddocs-background);
-    --dt-on-background: var(--ddocs-on-background);
-    --dt-on-background-secondary: var(--ddocs-on-surface-variant);
-    --dt-surface: var(--ddocs-surface);
-    --dt-on-surface: var(--ddocs-on-surface);
-    --dt-on-surface-variant: var(--ddocs-on-surface-variant);
-    --dt-primary: var(--ddocs-primary);
-    --dt-on-primary: var(--ddocs-on-primary);
-    --dt-primary-container: var(--ddocs-primary-container);
-    --dt-outline-variant: var(--ddocs-outline-variant);
-    
-    --dt-primary-action: var(--ddocs-primary);
+@-moz-document regexp("https:\\/\\/docs\\.google\\.com\\/picker\\/v2\\/home\\?[\\s\\S]+Google%20Images[\\s\\S]+parent=https%3A%2F%2Fdocs\\.google\\.com[\\s\\S]+")  { 
+/* Insert Google Images sidebar */
+  .vhoiae.KkxPLb {
+    background-color: var(--ddocs-surface-container);
     
     --gm3-sys-color-primary: var(--ddocs-primary);
     --gm3-sys-color-on-primary: var(--ddocs-on-primary);
     --gm3-sys-color-primary-container: var(--ddocs-primary-container);
     --gm3-sys-color-on-primary-container: var(--ddocs-on-primary-container);
+    
+    --gm3-sys-color-secondary: var(--ddocs-secondary);
+    --gm3-sys-color-on-secondary: var(--ddocs-on-secondary);
     --gm3-sys-color-secondary-container: var(--ddocs-secondary-container);
+    --gm3-sys-color-on-secondary-container: var(--ddocs-on-secondary-container);
+    
     --gm3-sys-color-surface-container: var(--ddocs-surface-container);
-    --gm3-sys-color-on-surface-variant: var(--ddocs-on-surface-variant);
+    --gm3-sys-color-surface-container-highest: var(--ddocs-surface-container-highest);
+    --gm3-sys-color-surface-variant: var(--ddocs-surface-container-highest);
     --gm3-sys-color-on-surface: var(--ddocs-on-surface);
-    
-    --mdc-ripple-hover-opacity: var(--ddocs-hover-state-layer-opacity);
+    --gm3-sys-color-on-surface-variant: var(--ddocs-on-surface-variant);
+    --gm3-sys-color-inverse-surface: var(--ddocs-inverse-surface);
+    --gm3-sys-color-inverse-on-surface: var(--ddocs-inverse-on-surface);
   }
-
-  body.yYWAMb, 
-  .ZcpFRb {
+  
+  .ZcpFRb /* div behind everything */ {
     background-color: var(--ddocs-surface-container);
   }
   
-  .Q6HCU.kRP9Nb.DgpDtf.uGAPab /* Container of everything */ {
-    &.Cj5uFb /* When scrolled */ {
-      & .gyDYrb>.yawtRb.wSZLdc /* Titlebar */, 
-      & .yvPjCb /* Tab bar */, 
-      & .iZJb2e /* Breadcrumb bar */, 
-      & .ndfHFb-jyrRxf-tJHJj /* Bar with sort order (list view) */ {
-        background-color: var(--ddocs-surface-container-high); // To show elevation 
-        transition: background 0.1s;
-      }
-    }
+  .Eu9xcc /* Search bar margin */ {
+    padding-top: 0;
   }
   
-  .gyDYrb>.yawtRb.wSZLdc /* Titlebar */ {
-    background: none;
-    transition: background 0.2s;
-
-    & button {
-      --dt-neutral-action-stateful: var(--ddocs-on-surface-variant);
-      --dt-neutral-action-state-layer: var(--ddocs-on-surface-variant);
-
-      & svg {
-        fill: var(--ddocs-on-surface-variant);
-      }
-    }
-  }
-  
-  .gyDYrb>.yawtRb.RBphC /* Search bar */ {
-    background-color: var(--ddocs-surface-container-high);
-    
-    & .fjSJOb {
-      background: none;
-      
-      & button {
-        --dt-neutral-action-stateful: var(--ddocs-on-surface-variant);
-        --dt-neutral-action-state-layer: var(--ddocs-on-surface-variant);
-
-        & svg {
-          fill: var(--ddocs-on-surface-variant);
-        }
-      }
-      
-      & input.yNVtPc /* Placeholder */ {
-        color: var(--ddocs-on-surface-variant);
-        opacity: 1;
-        -webkit-text-fill-color: currentColor;
-      }
-      & input.Ax4B8 /* Search terms is in a separate input element for some reason */ {
-        color: var(--ddocs-on-surface);
-      }
-      
-      & .tWfTvb>.jBmls /* Filters */ {
-        background-color: var(--ddocs-surface-container-high);
-        border-top: 1px solid var(--ddocs-outline);
-        box-shadow: none;
-        margin-top: 0;
-        
-        & .gtjro /* Filter results by */ {
-          color: var(--ddocs-on-surface-variant);
-        }
-        & .oKubKe[aria-selected="true"] /* Filter */ {
-          background-color: var(--ddocs-on-surface-focus);
-        }
-        & .OH19Oe, .C2fNU /* Filter text and icon */ {
-          color: var(--ddocs-on-surface);
-          
-          & [fill="#757575"] {
-            fill: var(--ddocs-on-surface-variant);
-          }
-        }
-      }
-    }
-  }
-
-  .yvPjCb /* Tab bar */ {
-    background: none;
-    border-bottom-color: var(--ddocs-outline-variant);
-    transition: background 0.2s;
-
-    &>.VfPpkd-AznF2e-ZMv3u /* Tabs */ button.WbUJNb /* Tab */ {
-      color: var(--ddocs-on-surface-variant);
-      &.VfPpkd-AznF2e-OWXEXe-auswjd /* Selected tab */ {
-        color: var(--ddocs-primary);
-
-        & .rvBHac>.VfPpkd-AznF2e-wEcVzc-OWXEXe-NowJzb /* Tab underline */ {
-          border-color: currentColor;
-        }
-      }
-
-      & span.VfPpkd-jY41G-V67aGc /* Tab text */ {
-        color: currentColor;
-      }
-
-      & .VfPpkd-YVzG2b /* Ripple */ {
-        --mdc-ripple-color: currentColor;
-      }
-    }
-
-    & button.avhARe /* Tab scroll button */ {
-      &>svg.N5Br5 {
-        background-color: var(--ddocs-surface-container-highest);
-        fill: var(--ddocs-on-surface);
-      }
-    }
-  }
-  
-  .ye3Lg /* Breadcrumb and files area */ {
-    background: none;
-  }
-
-  .iZJb2e /* Breadcrumb bar */ {
-    transition: background 0.2s;
-    
-    & .fuIls /* Caret */ {
-      opacity: 1;
-    }
-
-    & .kZyufc /* Grid/list view switch */ {
-      & .VTBa7b /* Ripple */ {
-        background-image: radial-gradient(circle farthest-side, var(--ddocs-on-surface-variant-focus), var(--ddocs-on-surface-variant-focus) 80%, var(--ddocs-on-surface-variant-focus) 100%);
-      }
-    }
-
-    &+.GtrNOb /* Line below breadcrumb bar */ {
-      display: none;
-    }
-  }
-  
-  .Cj5uFb .GtrNOb /* Line below breadcrumb bar */ {
-    display: none;
-  }
-  
-  .SI7vke .ndfHFb-XuHpsb-haAclf /* Files area */ {
-    background: transparent;
-    border: none;
-    scrollbar-color: var(--ddocs-outline) transparent;
-    
-    & .ndfHFb-ObfsIf-Bpn8Yb-uDEFge-sM5MNb-Mk9A4c /* Bar with sort order (grid view) */ {
-      & .ndfHFb-Bz112c-LgbsSe.ndfHFb-fmcmS-LgbsSe:not(.VIpgJd-Kb3HCc-LgbsSe-OWB6Me):not(.tk3N6e-LgbsSe-OWB6Me) /* Sorting attribute */ {
-        &:focus {
-          background-color: var(--ddocs-on-surface-focus);
-        }
-      }
-      & .ndfHFb-Bz112c-LgbsSe /* Sorting direction */ {
-        &:focus {
-          background-color: var(--ddocs-on-surface-focus);
-        }
-      }
-    }
-    & .ndfHFb-jyrRxf-tJHJj /* Bar with attributes and sorting controls (list view) */ {
-      border-bottom: none;
-      transition: background 0.2s;
-      
-      & .ndfHFb-jyrRxf-Bpn8Yb-mhHukc-hFsbo svg {
-        fill: var(--ddocs-on-surface-variant);
-      }
-    }
-    
-    & .ndfHFb-ObfsIf-jXK9ad-haAclf /* Each file (grid view) */ {
-      background-color: var(--ddocs-surface-container-highest);
-      border-radius: 12px;
-      
-      &>.eizQhe-ObfsIf-jXK9ad /* Kinda using this as a state layer */ {
-        background: none;
-        border-color: transparent;
-        border-radius: 12px;
-        color: var(--ddocs-on-surface);
-        transition: var(--off);
-        width: calc(100% - 2px);
-      }
-      &:hover>.eizQhe-ObfsIf-jXK9ad {
-        background-color: var(--ddocs-on-surface-hover);
-        transition: var(--on);
-      }
-      &:focus>.eizQhe-ObfsIf-jXK9ad {
-        background-color: var(--ddocs-on-surface-focus);
-      }
-      &[aria-selected="true"]>.eizQhe-ObfsIf-jXK9ad {
-        background-color: var(--ddocs-primary-container);
-        border-color: var(--ddocs-primary);
-        color: var(--ddocs-on-primary-container);
-      }
-      
-      & .eizQhe-ObfsIf-mJRMzd-PFprWc:not(.HiaYvf-SfQLQb-jAb3A-AHe6Kc) /* Background around folder icons (when sorted not by name) */ {
-        background: none;
-      }
-      .HiaYvf-SfQLQb-jAb3A-AHe6Kc /* File thumbnail transparent areas */ {
-        background-color: var(--darkestgray);
-        background-image:
-          linear-gradient(45deg, var(--ddocs-surface-container-highest) 25%,transparent 25%,transparent 75%, var(--ddocs-surface-container-highest) 75%, var(--ddocs-surface-container-highest)),
-          linear-gradient(45deg, var(--ddocs-surface-container-highest) 25%,transparent 25%,transparent 75%, var(--ddocs-surface-container-highest) 75%, var(--ddocs-surface-container-highest));
-      }
-      
-      & .eizQhe-ObfsIf-r4nke, span.eizQhe-mJRMzd-V1ur5d-fmcmS /* File name */ {
-        color: currentColor;
-      }
-    }
-    
-    & .ndfHFb-jyrRxf-oKdM2c /* Each file (list view) */ {
-      
-      &>.ndfHFb-jyrRxf-eEDwDf {
-        border-bottom-color: var(--ddocs-outline-variant);
-        
-        & .ndfHFb-vWsuo-s4QLm-ibnC6b /* Share date */ {
-          color: var(--ddocs-on-surface-variant);
-        }
-        
-        & .eizQhe-jyrRxf-TzA9Ye-Bz112c-uqeOfd {
-          opacity: 1;
-          
-          &>svg.ndfHFb-vWsuo-haDnnc-At1hV-edvN0e {
-            fill: var(--ddocs-on-surface-variant);
-          }
-        }
-      }
-      
-      &:focus {
-        outline: none;
-        &::after {
-          opacity: var(--ddocs-focus-state-layer-opacity);
-        }
-        &>.ndfHFb-jyrRxf-eEDwDf {
-          border-bottom-color: var(--ddocs-outline-variant);
-          &>.ndfHFb-jyrRxf-eEDwDf-hpYHOb-Q4BLdf {
-            border: none !important;
-            padding: 1px 0 0 1px !important;
-          }
-        }
-      }
-      &.ndfHFb-jyrRxf-oKdM2c-gk6SMd /* Selected */ {
-        color: var(--ddocs-on-primary-container);
-        
-        & .ndfHFb-jyrRxf-eEDwDf-BPrWId {
-          border: none !important;
-          padding-left: 1px !important;
-        }
-        & .eizQhe-jyrRxf-V1ur5d-r4nke>span.eizQhe-mJRMzd-V1ur5d-fmcmS {
-          color: var(--ddocs-on-primary-container);
-        }
-      }
-    }
-  }
-  
-  .ncEWSd-oKdM2c-Bz112c, .ncEWSd-oKdM2c-fmcmS /* Folder icons and names placeholder while loading */ {
-    background-color: var(--ddocs-outline-variant);
-  }
-  
-  .TOb6Ze .Bl7R4c-r4nke, .X9XeLb .Bl7R4c-r4nke, .aJfoSc .Bl7R4c-r4nke, .cWKK1c .Bl7R4c-r4nke, .vhoiae .Bl7R4c-r4nke /* Folder name in the "Add shortcut" dialog when you already have a shortcut */ {
-    color: var(--ddocs-on-surface);
-  }
-  
-  .ndfHFb-xl07Ob /* Menus */ {
-    background-color: var(--ddocs-surface-container-high);
-    
-    &.ndfHFb-xl07Ob-ZiwkRe::after /* Used for opening animation */ {
-      background-image: linear-gradient(to bottom, transparent 0%, var(--ddocs-surface-container-high) 50%);
-    }
-    
-    & .VIpgJd-j7LFlb-sn54Q /* Highlighted menu item */ {
-      background-color: transparent;
-    }
-  }
-  
-  table td.gssb_e /* Search suggestions */ {
-    background-color: var(--ddocs-surface-container-high);
-    border-bottom: none;
-    border-top: 1px solid var(--ddocs-outline);
-    
-    & table.gssb_m {
-      background: none;
-      color: var(--ddocs-on-surface);
-      
-      & .gssb_i /* Hovered suggestions */ {
-        background-color: var(--ddocs-on-surface-hover);
-      }
-      
-      & svg[fill="#808080"] /* Magnifying glass icon */ {
-        fill: var(--ddocs-on-surface-variant);
-      }
-      & .gstq_c /* Email addresses */ {
-        color: var(--ddocs-on-surface-variant);
-      }
-    }
-  }
-
-  .ndfHFb-jyrRxf-haAclf .ndfHFb-rBfmuc-E2o6qc-tJHJj /* Time range separators (in "Recent" view) */ {
-    border-bottom-color: var(--darkgray);
-    padding-left: 20px;
-  }
-  .pGOlGd .ndfHFb-jyrRxf-haAclf .ndfHFb-rBfmuc-E2o6qc-V67aGc /* Time range text */ {
-    color: var(--lightgray);
-  }
-  img.eizQhe-ObfsIf-mJRMzd-PFprWc-RJLb9c /* File thumbnails */ {
-    filter: brightness(80%);
-  }
-  
-  .eizQhe-jyrRxf-V1ur5d-r4nke > .eizQhe-mJRMzd-V1ur5d-fmcmS, .eizQhe-jyrRxf-V1ur5d-r4nke /* List view file names */,
-  .eizQhe-ObfsIf-J2xVie-ndfHFb-haAclf .eizQhe-ObfsIf-r4nke /* Shared drives */ {
-    color: var(--ddocs-on-surface);
-  }
-  .eizQhe-ObfsIf-J2xVie-ndfHFb-MZArnb-UjZuef /* Shared drive properties */ {
-    color: var(--ddocs-on-surface-variant);
-  }
-  
-  .tesDId-Bz112c-haAclf[style*="--minpick-row-folder-color: #5f6368;"] /* Folder icons in copy document folder selector */ {
-    --minpick-row-folder-color: var(--ddocs-on-surface-variant) !important;
-  }
-  .aqdrmf-rymPhb-KkROqb:has(.aqdrmf-rymPhb-Abojl) /* Not a helpful suggestion icon */ {
-    color: var(--ddocs-on-surface-variant);
-  }
-
-  .ndfHFb-vWsuo-haDnnc-At1hV-edvN0e /* Shared file icon */ {
-    fill: var(--ddocs-on-surface-variant);
-  }
-
-  .BxNLed /* Bottom bar with Insert button */ {
+  .DgpDtf .fjSJOb /* Search bar */ {
     background-color: var(--ddocs-surface-container-highest);
+    border: none;
+    border-radius: 48px;
+    height: 48px;
     
-    &>.jg93qc button /* X button */ {
-      color: var(--ddocs-on-surface-variant) !important;
-      
-      & .VfPpkd-Bz112c-Jh9lGc /* Ripple */ {
-        --mdc-ripple-color: currentColor;
-      }
-      & svg {
-        fill: currentColor;
-      }
+    .ZWZruf /* Flexbox inside search container turns white on focus */ {
+      background: none;
     }
     
-    &>.e0eYxe /* # selected */ {
-      color: var(--ddocs-on-surface);
-    }
-    
-    &>.HUStxf>button /* Insert button */ {
-      border-radius: 1.25rem;
-      height: 2.5rem;
-    }
-  }
-}
-
-@-moz-document regexp("https:\\/\\/docs\\.google\\.com\\/picker\\/v2\\/home\\?[\\s\\S]+&parent=https%3A%2F%2Fdocs\\.google\\.com[\\s\\S]+") {
-/* Google Images picker / Open file dialog */
-  // I’m styling this as if it were a Search view, except it’s a normal container to match other sidebars instead of a container-high: https://m3.material.io/components/search/specs
-  
-  body.XV0XSd.KkxPLb {
-    --dt-primary: var(--ddocs-primary); --gm3-sys-color-primary: var(--ddocs-primary);
-    --dt-on-primary: var(--ddocs-on-primary); --gm3-sys-color-on-primary: var(--ddocs-on-primary);
-    --dt-primary-container: var(--ddocs-primary-container);
-    --dt-on-primary-container: var(--ddocs-on-primary-container);
-    --dt-background: var(--ddocs-surface-container);
-    --dt-on-background: var(--ddocs-on-background);
-    --dt-surface-container: var(--ddocs-surface-container);
-    --dt-surface-container-high: var(--ddocs-surface-container-high);
-    --dt-on-surface: var(--ddocs-on-surface); --gm3-sys-color-on-surface: var(--ddocs-on-surface);
-    --dt-on-surface-variant: var(--ddocs-on-surface-variant); --gm3-sys-color-on-surface-variant: var(--ddocs-on-surface-variant);
-    --dt-inverse-surface: var(--ddocs-inverse-surface);
-    --dt-inverse-on-surface: var(--ddocs-inverse-on-surface);
-    --dt-primary-action-stateful: var(--ddocs-primary);
-    --dt-neutral-action: var(--ddocs-on-surface-variant);
-    --dt-neutral-action-stateful: var(--ddocs-on-surface-variant);
-    --dt-neutral-action-state-layer: var(--ddocs-on-surface-variant);
-  }
-  
-  // Background
-  body>.ZcpFRb#yDmH0d {
-    background-color: var(--ddocs-surface-container);
-  }
-  
-  // Header
-  .XV0XSd .DgpDtf .fjSJOb {
-    input.Ax4B8 /* Search bar (there’s two <input>s, this is the non-disabled one) */ {
-      color: var(--ddocs-on-surface);
-    }
-    button.Icoilb /* Close button */ svg {
+    .nh8htf svg /* Search icon */ {
       fill: var(--ddocs-on-surface-variant);
     }
-  }
-  
-  // Divider
-  .XV0XSd .GtrNOb {
-    border-bottom-color: var(--ddocs-outline-variant);
-    box-shadow: none; // M3 doesn’t like shadows below headers anymore
-  }
-  
-  // “Google Images” screen
-  .SWGy0d {
-    img.hTbDCf /* Google logo */ {
-      filter: grayscale(1) brightness(4) brightness(0.89); // Adjusts png logo colour to match --ddocs-on-surface
-    }
-    .UCvCZb /* “images” */, 
-    .kkN4Se>a /* “Learn more” link */ {
-      color: var(--ddocs-primary);
-    }
-  }
-  
-  // Google Drive: file names parent (for ellipsis colour)
-  .XV0XSd .eizQhe-ObfsIf-r4nke {
-    color: var(--ddocs-on-surface);
-  }
-  
-  // Search results screen
-  .XV0XSd .ZNI2yf {
-    padding-left: 12px;
-    scrollbar-color: var(--ddocs-outline) transparent;
-    scrollbar-gutter: stable both-edges;
-  }
-  
-  // Each search result
-  .KXOEcf {
-    .eppE7e /* Shadow behind magnifying glass */ {
-      display: block; // Transition visibility of shadow using opacity instead of display so that it can be animated.
-      opacity: 0;
-      transition: border-radius 0.1s, margin 0.1s, opacity .135s cubic-bezier(0,0,.2,1), width 0.1s;
-    }
-    &:hover .eppE7e {
-      opacity: 1;
-    }
-    .tJJJGe &:focus {
-      box-shadow: none;
-      outline: 2px solid var(--ddocs-primary);
-      outline-offset: 1px; // replace the focus effect with something more visible even if the image contents are a light colour.
-    }
-    
-    background-color: var(--ddocs-primary-container);
-    .S2D11c /* Innermost container of image */ {
-      box-sizing: border-box;
-      transition: padding 0.1s;
-      &>img.HVqWzd {
-        height: 100% !important;
-        transition: border-radius 0.1s;
-        width: 100% !important;
-      }
-    }
-    .YaUWZc /* Checkmark (only when inserting, not replacing images) */ {
-      left: 0;
-      top: 0;
-      transform: none !important;
-      
-      ellipse {
-        fill: var(--ddocs-on-primary);
-      }
-      path[fill="#4285F4"] {
-        fill: var(--ddocs-primary);
-      }
-    }
-    .ehm1ab /* Magnifying glass itself */ {
-      transition: bottom 0.1s, right 0.1s;
-    }
-    @media (prefers-reduced-motion) {
-      .S2D11c, .S2D11c>img.HVqWzd, .eppE7e, .ehm1ab {
-        transition: none !important;
-      }
-    }
-    
-    .XV0XSd &.LLcSke /* Selected search result */ {
-      &>.gdd2W /* Nesting containers of image */ {
-        transform: none;
-        .S2D11c {
-          padding: 10px;
-          &>img {
-            border-radius: 10px;
-          }
-        }
-      }
-      .eppE7e /* Shadow behind zoom button */ {
-        border-radius: 10px;
-        margin: 10px;
-        width: calc(100% - 20px);
-      }
-      .ehm1ab /* Zoom button */ {
-        bottom: 10px;
-        right: 10px;
-      }
-    }
-  }
-  
-  // Bottom bar with “Insert” button
-  .BxNLed.bwIXad {
-    button.p9NqC.qoCZef /* X button */ {
-      --gm-iconbutton-ink-color: var(--ddocs-on-primary-container);
-      
-      svg>path:not([fill="none"]) {
-        fill: var(--ddocs-on-primary-container);
-      }
-    }
-    button.oWBWHf.sj692e /* “Insert” button */ {
-      --gm-fillbutton-state-color: var(--ddocs-on-primary);
-      --mdc-ripple-hover-opacity: var(--ddocs-hover-state-layer-opacity);
-      --mdc-ripple-focus-opacity: var(--ddocs-focus-state-layer-opacity);
-      border-radius: 18px;
-      box-shadow: none;
-    }
-  }
-}
-
-@-moz-document regexp("https:\\/\\/docs\\.google\\.com\\/picker\\/v2\\/home\\?req=.*%22Google%20Photos%22.*&parent=https%3A%2F%2Fdocs\\.google\\.com&pfname=&rpctoken=[0-9]+") {
-  // Google Photos picker
-  :root, .XV0XSd.KkxPLb {
-    --dt-primary: var(--ddocs-primary);
-    --dt-on-primary: var(--ddocs-on-primary);
-    --dt-primary-container: var(--ddocs-primary-container);
-    --dt-on-background: var(--ddocs-on-background);
-    --dt-surface-variant: var(--ddocs-surface-container-highest);
-    --dt-on-surface-variant: var(--ddocs-on-surface-variant);
-    --dt-neutral-action-state-layer: var(--ddocs-on-surface-variant);
-    
-    --mdc-ripple-hover-opacity: var(--ddocs-hover-state-layer-opacity);
-    --mdc-ripple-focus-opacity: var(--ddocs-focus-state-layer-opacity);
-  }
-  
-  .yawtRb .Icoilb svg /* Close icon */, 
-  .yawtRb .lVYtmc svg /* Back icon */, 
-  .yawtRb .vaAiZ svg /* Search icon */ {
-    fill: var(--ddocs-on-surface-variant);
-  }
-  
-  body.yYWAMb {
-    background-color: var(--ddocs-surface-container-low);
-  }
-  
-  .ZcpFRb {
-    background: none;
-  }
-  .Q6HCU.kRP9Nb.DgpDtf.uGAPab.yxmr8b /* Container of everything */ {
-    &.Cj5uFb /* When scrolled */ {
-      &>.pw1uU+div /* Top */ {
-        background-color: var(--ddocs-surface-container-high);
-        transition: background-color 0.1s;
-      }
-    }
-  }
-  
-  .DgpDtf>.pw1uU+div /* Top */ {
-    transition: background-color 0.2s;
-    
-    &>.gyDYrb /* Title bar */ >.yawtRb {
-      background: none;
-    }
-    
-    &>.gyDYrb .fjSJOb /* Search bar */ {
-      background: none;
-      &:focus-within {
-        background-color: var(--ddocs-surface-container-high);
-      }
-      
-      & .VOEIyf /* Search field */ {
-        & input.yNVtPc /* Placeholder */ {
-          color: var(--ddocs-on-surface-variant);
-          opacity: 1;
-          -webkit-text-fill-color: currentColor;
-        }
-        & input.Ax4B8 /* Search terms */ {
-          color: var(--ddocs-on-surface);
-        }
-      }
-    }
-    
-    &>.yvPjCb /* Tab bar */ {
-      background: none;
-      border-bottom-color: var(--ddocs-outline-variant);
-      
-      & button.VfPpkd-AznF2e /* Tab */ {
+    input.Ax4B8, input.yNVtPc /* Search text */ {
+      caret-color: var(--ddocs-primary);
+      color: var(--ddocs-on-surface);
+      font-size: 1rem;
+      &::placeholder {
         color: var(--ddocs-on-surface-variant);
-        &.VfPpkd-AznF2e-OWXEXe-auswjd /* Selected tab */ {
-          color: var(--ddocs-primary);
-        }
-        
-        & .VfPpkd-YVzG2b /* Ripple */ {
-          --mdc-ripple-color: currentColor;
-        }
-        
-        & .VfPpkd-jY41G-V67aGc /* Tab text */ {
-          color: inherit;
-        }
-        & .rvBHac .VfPpkd-AznF2e-wEcVzc-OWXEXe-NowJzb /* Selected tab underline */ {
-          border-color: currentColor;
-        }
+      }
+      &::selection {
+        background-color: rgb(from var(--ddocs-primary) r g b / 0.4);
       }
     }
-  }
-  
-  .H0U9m /* Main area */ .sz33sf {
-    background: none;
     
-    & .GtrNOb /* Border and shadow below tab bar */ {
-      display: none; // Material 3 uses colour tones, not shadows, to depict elevation.
-    }
-    
-    & .uxFseb /* Breadcrumbs area */ .fuIls {
-      opacity: 1;
-      
-      &>svg[fill="#000000"] {
+    .bL32m /* Button to clear search bar */ {
+      margin-right: unset;
+      .ZTvqgb {
+        margin: 4px;
+      }
+      button {
+        height: 40px; width: 40px;
+        margin: 0;
+      }
+      svg {
         fill: var(--ddocs-on-surface-variant);
       }
-    } 
-    
-    & .rbd1le, .ZNI2yf /* Actual main area */ {
-      scrollbar-color: var(--ddocs-outline) transparent;
-      
-      & .KXOEcf /* Image frames */ {
-        background-color: var(--ddocs-primary-container);
-        
-        & .YaUWZc /* Checkmark */ {
-          background-color: #384355;
-          border-radius: 50%;
-          height: min-content; // To add a gap between checkmark and photo
-          left: 6px;
-          top: $left;
-          transform: none;
-          width: $height;
-          
-          & svg {
-            & [fill="#ffffff"] {
-              fill: var(--ddocs-on-primary);
-            }
-            & [fill="#4285F4"] {
-              fill: var(--ddocs-primary);
-            }
-          }
-        }
-        & .YaUWZc+.S2D11c /* Inner image frame when checkmark is available */ {
-          background-color: #384355;
-        }
-        
-        & .S2D11c /* Inner image frame when checkmark is not available */ {
-          background-color: var(--ddocs-primary);
-        }
-        
-        & img {
-          transition: all 0.2s;
-        }
-        
-        &>.bpjvz /* Magnifying glass area */ {
-          transition: all 0.2s;
-        }
-        
-        &[aria-selected="true"] /* Selected images */ {
-          box-shadow: unset;
-          &>.gdd2W {
-            transform: unset;
-          }
-          & img {
-            border-radius: 0.5rem;
-            height: calc(100% - 1.5rem) !important;
-            margin: 0.75rem;
-            width: $height;
-          }
-          &>.bpjvz /* Magnifying glass shadow */ {
-            height: calc(100% - 1.5rem);
-            margin: 0.75rem;
-            transform: unset;
-            width: $height;
-            
-            &>.eppE7e {
-              border-radius: 0.75rem;
-            }
-          }
-        }
-      }
-    }
-    & .ZNI2yf /* Actual main area for Albums tab */ {
-      
-      &>.KXOEcf, .iGHc9 {
-        background: none;
-      }
-      & img.TVbZhd /* Album covers */ {
-        border-radius: 0.75rem;
-      }
     }
   }
   
-  @media (prefers-reduced-motion) {
-    .KXOEcf :is(img, .bpjvz, .eppE7e) {
-      transition: none !important;
-    }
-  }
-  
-  .R9Lal, .saXBZ /* No search results */ {
-    color: var(--ddocs-on-surface);
-  }
-  
-  .aw9Lfe>.BxNLed /* Insert button bar */ {
-    
-    &>.jg93qc button /* X button */ {
-      color: var(--ddocs-on-primary-container);
-      
-      & .VfPpkd-Bz112c-Jh9lGc {
-        --mdc-ripple-color: currentColor;
-      }
-      & svg[fill="#3367d6"] {
-        fill: currentColor;
-      }
-    }
-    
-    &>.e0eYxe /* Number of selected items */ {
-      color: var(--ddocs-on-primary-container);
-    }
-    
-    &>.HUStxf button /* Insert button */ {
-      border-radius: calc($height / 2);
-      height: 2.5rem;
-      
-      & .VfPpkd-Jh9lGc /* Ripple */ {
-        --gm-fillbutton-state-color: var(--ddocs-on-primary);
-      }
-    }
+  .SWGy0d .Xz3lmc.GXSsHe /* Google Images welcome page (?) logo */ {
+    filter: contrast(0) brightness(2)
   }
 }
 
-@-moz-document regexp("https:\\/\\/docs\\.google\\.com\\/sharing\\/boq\\/driveshare\\?[\\s\\S]+origin=https%3A%2F%2Fdocs\\.google\\.com"), regexp("https:\\/\\/(docs|drive)\\.google\\.com\\/drivesharing\\/driveshare\\?[\\S]+origin=https%3A%2F%2Fdocs\\.google\\.com[\\S]+"), regexp("https:\\/\\/drive\\.google\\.com\\/picker\\/minpick\\/main\\?parent=https%3A%2F%2Fdocs\\.google\\.com&mreq=[\\S]+%22application%2Fvnd\\.google-apps\\.document%22[\\S]+"), regexp("https:\\/\\/(docs|drive)\\.google\\.com\\/drivesharing\\/requestaccess\\?[\\S]+&initialCommandHint=current_user_request_access&origin=https%3A%2F%2Fdocs\\.google\\.com[\\S]+") {
-  /* Share dialog (3rd url is “Move to” dialog; 4th url is “Request access”) */
+@-moz-document regexp("https:\\/\\/docs\\.google\\.com\\/sharing\\/boq\\/driveshare\\?[\\s\\S]+origin=https%3A%2F%2Fdocs\\.google\\.com"), regexp("https:\\/\\/(docs|drive)\\.google\\.com\\/drivesharing\\/driveshare\\?[\\S]+origin=https%3A%2F%2Fdocs\\.google\\.com[\\S]+"), regexp("https:\\/\\/docs\\.google\\.com\\/drivesharing\\/dialog\\/share\\?[\\s\\S]+&origin=https%3A%2F%2Fdocs\\.google\\.com[\\s\\S]+"), regexp("https:\\/\\/drive\\.google\\.com\\/picker\\/minpick\\/main\\?parent=https%3A%2F%2Fdocs\\.google\\.com&mreq=[\\S]+%22application%2Fvnd\\.google-apps\\.document%22[\\S]+"), regexp("https:\\/\\/(docs|drive)\\.google\\.com\\/drivesharing\\/requestaccess\\?[\\S]+&initialCommandHint=current_user_request_access&origin=https%3A%2F%2Fdocs\\.google\\.com[\\S]+") {
+  /* Share dialog (4th url is “Move to” dialog; 5th url is “Request access”) */
   
   .vhoiae.KkxPLb {
     scrollbar-color: var(--ddocs-outline) transparent;
@@ -6484,7 +5825,9 @@ Google Docs renders each page as a single <canvas> element, which may have made 
     --dt-surface: var(--ddocs-surface);
     --dt-on-surface: var(--ddocs-on-surface);
     --dt-surface-container-high: var(--ddocs-surface-container-high);
+    --gm3-sys-color-surface-container-high: var(--ddocs-surface-container-high);
     --dt-surface-variant: var(--ddocs-surface-container-highest);
+    --gm3-sys-color-surface-variant: var(--ddocs-surface-container-highest);
     --dt-inverse-surface: var(--ddocs-inverse-surface);
     --dt-inverse-on-surface: var(--ddocs-inverse-on-surface);
     
@@ -6505,18 +5848,16 @@ Google Docs renders each page as a single <canvas> element, which may have made 
     --gm3-sys-color-on-surface-variant: var(--ddocs-on-surface-variant);
     --gm-outlinedtextfield-placeholder-color: var(--ddocs-on-surface-variant);
     --gm-chip-state-color: var(--ddocs-on-surface);
+    --gm3-sys-color-surface-container-highest: var(--ddocs-surface-container-highest);
     
     --dt-outline: var(--ddocs-outline);
+    --gm3-sys-color-outline: var(--ddocs-outline);
     --dt-outline-variant: var(--ddocs-outline-variant);
     --gm3-sys-color-outline-variant: var(--ddocs-outline-variant);
     
     --ws-sys-color-extended-on-grey-outline: var(--ddocs-on-surface-variant);
   }
 
-  .eVDL2-WsjYwc /* Background */ {
-    background-color: var(--ddocs-background);
-    border-radius: 28px;
-  }
   
   body.vhoiae div.mNL6p /* Titlebar */ {
     margin-right: 12px;
@@ -6616,6 +5957,14 @@ Google Docs renders each page as a single <canvas> element, which may have made 
           background-image: radial-gradient(circle farthest-side, color-mix(in srgb, var(--ddocs-primary), transparent 84%), color-mix(in srgb, var(--ddocs-primary), transparent 84%) 80%, transparent 100%);
         }
       }
+    }
+  }
+  
+  .WT28gc-I7wDP-IOQEDe /* Move dialog search bar */ {
+    background-color: var(--ddocs-surface-container-high);
+    &:focus-within {
+      background-color: var(--ddocs-surface-container-high);
+      box-shadow: none;
     }
   }
 }
